@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Privacy Policy — Meeting Cost</title>
-<meta name="description" content="Privacy policy for Meeting Cost on Apple Watch and iPhone. No account, no ads, no tracking; usage statistics only if you say yes, crash reports you can turn off.">
+<meta name="description" content="Privacy policy for Meeting Cost on Apple Watch, iPhone and Mac. No account, no ads, no tracking; usage statistics only if you say yes, crash reports you can turn off.">
 <meta name="color-scheme" content="dark light">
 <style>
 *{box-sizing:border-box}
@@ -31,7 +31,7 @@ footer p{color:#6F695F}
 <main id="content">
 
 <h1>Meeting Cost — Privacy Policy</h1>
-<p class="meta"><strong>Last updated:</strong> 2026-11-13 &nbsp;·&nbsp; <strong>Applies from:</strong> Meeting Cost 2.0</p>
+<p class="meta"><strong>Last updated:</strong> 2026-12-28 &nbsp;·&nbsp; <strong>Applies from:</strong> Meeting Cost 2.0</p>
 
 <hr>
 
@@ -41,27 +41,31 @@ footer p{color:#6F695F}
 <p>Meeting Cost («Meeting Cost: Live Money Timer» on the App Store) is made by <strong>Dzianis Bely, sole trader (JDG), Poland</strong>, the controller of the data described here. Contact: <a href="mailto:dzianis.bely@proton.me">dzianis.bely@proton.me</a>.</p>
 
 <h2 id="on-your-device">2. On your device</h2>
-<p>Your rate, receipts, presets, groups and settings are stored on your Apple Watch and iPhone, encrypted by Apple, and shared only with the app's own complication, widgets, Live Activity and Controls. The labels and rates in groups are what you type; the app never reads your contacts. A running meeting passes directly between your own watch and iPhone (Watch Connectivity) and never goes to iCloud. A receipt or an export leaves the app only when you share it yourself through Apple's share sheet. Siri is handled by the system; the app only gets «start» or «stop». The app asks for no permission.</p>
-<p>Only the four things below leave your device. Purchases, statistics and crash reports each use their own random ID made by the app; none contains your name, but each singles out your installation, so under EU law this is pseudonymous personal data and we treat it as personal data.</p>
+<p>Your rate, receipts, presets, groups and settings are stored on your Apple Watch, iPhone and Mac, encrypted by Apple, and shared only with the app's own complication, widgets, Live Activity and Controls. The labels and rates in groups are what you type; the app never reads your contacts. A running meeting passes directly between your own watch and iPhone (Watch Connectivity), and to your Mac or iPad by Handoff, encrypted by Apple. It goes to iCloud only for <a href="#mac-link">the link with the Mac</a>. A receipt or an export leaves the app only when you share it yourself through Apple's share sheet. Siri and Shortcuts are handled by the system: the app gets the command and gives back the names of your presets, the amount and the time.</p>
+<p>The app can ask for four permissions, and keeps counting if you refuse: notifications (a meeting stopped on another device, a target passed; never an amount), Photos (to add the picture of a receipt; it cannot read your library), the local network and the calendar. On the Mac, with the ember sound on, the app checks whether a microphone is in use, to stay silent during calls. It never listens or records.</p>
+<p id="calendar"><strong>From the calendar</strong> (Pro, iPhone and Mac) reads your events of the last day and the next few minutes only when you tap it: title, time and who is invited. Apple offers only full access for this; the app changes nothing there. It keeps the number of people, and the title only if you turn on «Use the title on the receipt». The title then goes wherever the meeting and its receipt go. The rest is forgotten.</p>
+<p>Only the four things below go to somebody else's servers. Purchases, statistics and crash reports each use their own random ID made by the app; none contains your name, but each singles out your installation, so under EU law this is pseudonymous personal data and we treat it as personal data.</p>
 
 <h2 id="purchases">3. Purchases — RevenueCat</h2>
-<p>To unlock and restore Meeting Cost Pro, the app sends RevenueCat, Inc. (USA), our processor, a random customer ID, your purchase history, device model, OS and app version, language, storefront, the IDFV and your IP address (api.revenuecat.com), at each launch and at each purchase or restore. On iPhone the purchase screen is RevenueCat's (assets.pawwalls.com, api-paywalls.revenuecat.com) and also reports how it is used — shown, closed, a purchase started, cancelled or failed. Payment is handled by Apple; we never see it. A tip is reported the same way and unlocks nothing.</p>
+<p>To unlock and restore Meeting Cost Pro, the app sends RevenueCat, Inc. (USA), our processor, a random customer ID, your purchase history, device model, OS and app version, language, storefront, the IDFV and your IP address (api.revenuecat.com), at each launch and at each purchase or restore. On iPhone, iPad, Apple Vision Pro and Mac the purchase screen is RevenueCat's (assets.pawwalls.com, api-paywalls.revenuecat.com) and also reports how it is used — shown, closed, a purchase started, cancelled or failed. Payment is handled by Apple; we never see it.</p>
 <p>Basis: the purchase you asked for (Art. 6(1)(b) GDPR); the purchase-screen events and our sales statistics: our legitimate interest (Art. 6(1)(f)). RevenueCat and its sub-processors store the data in the USA under Standard Contractual Clauses until we stop using RevenueCat. Missing Pro? Settings → Pro → Restore purchase.</p>
 
 <h2 id="icloud-sync">4. iCloud sync — Meeting Cost Pro, per device</h2>
-<p>With Pro, Settings → Sync with iCloud is on unless you turn it off on that device. With sync on, your rate, receipts, presets, groups and settings are kept in your own private iCloud database and key-value storage by Apple, at your request (Art. 6(1)(b) GDPR), until you delete them. We cannot read them. A running meeting never goes there.</p>
+<p>With Pro, Settings → Sync with iCloud is on unless you turn it off on that device. With sync on, your rate, receipts, presets, groups and settings are kept in your own private iCloud database and key-value storage by Apple, at your request (Art. 6(1)(b) GDPR), until you delete them. We cannot read them.</p>
+<p id="mac-link"><strong>The link with the Mac.</strong> With sync on, the iPhone and each Mac keep one record in your private iCloud database, its contents encrypted: the running meeting (start, rate, room, target), the end and length of meetings stopped in the last seven days (up to 30 while another device still shows one as running), random device IDs and a key for the local network. After you turn sync off or Pro ends, the app deletes it within about a day, once it runs and reaches iCloud. A device not seen for 30 days is deleted by the others. «Erase all devices» leaves a note with its time and random meeting IDs for up to 30 days.</p>
+<p>Settings → Use the local network is off until you turn it on. The iPhone and the Mac then also send each other the meeting directly, encrypted, through no server. Others on that network can see that the app is there and the name of your iPhone, not the meeting.</p>
 
 <h2 id="usage-statistics">5. Usage statistics — PostHog, only if you say yes</h2>
-<p>The setup asks «We count too.» Until you tap Fine there or turn on Settings → Anonymous usage, nothing is collected. If you do, the device sends short events about how the app is used — the app opened, the setup's pages, a meeting started or stopped (with the room size and length as ranges), the purchase screen, a receipt shared or exported, a preset or group saved, a setting changed — with technical facts (app and OS version, device model, screen size, language, whether you own Pro), and a random statistics ID. Never amounts, rates, targets, currencies, names, labels, your IP address (discarded), location or the time zone.</p>
+<p>The setup asks «We count too.» Until you tap Fine there or turn on Settings → Anonymous usage, nothing is collected. If you do, the device sends short events about how the app is used — the app opened, the setup's pages, a meeting started or stopped (with the room size and length as ranges, and whether the number of people came from the calendar), the purchase screen, a receipt shared or exported, a preset or group saved, a setting changed — with technical facts (app and OS version, device model, screen size, language, whether you own Pro), and a random statistics ID. Never amounts, rates, targets, currencies, names, labels, event titles, your IP address (discarded), location or the time zone.</p>
 <p>Basis: your consent (Art. 6(1)(a) GDPR). Processor: PostHog, Inc., which stores the data on PostHog Cloud EU in Frankfurt (eu.i.posthog.com, eu-assets.i.posthog.com); access from the USA is covered by the EU-US Data Privacy Framework and Standard Contractual Clauses. Kept for one year. Turn it off any time in Settings → Anonymous usage, on each device.</p>
 
-<h2 id="crash-reports">6. Crash reports — Sentry, iPhone only</h2>
-<p>To find and fix crashes and freezes, the iPhone app sends a report when it crashes, is closed by the system, or freezes for more than two seconds: technical data such as where in the code it stopped, device model, memory, battery and thermal state, OS and app version. No sessions, no performance traces. Never names, amounts, typed text, screenshots, a device identifier or your IP address (not stored). Apple Watch sends none.</p>
+<h2 id="crash-reports">6. Crash reports — Sentry, iPhone, iPad, Apple Vision Pro and Mac</h2>
+<p>To find and fix crashes, the app on iPhone, iPad, Apple Vision Pro and Mac sends a report when the app crashes or is closed by the system: technical data such as where in the code it stopped, device model, memory, battery and thermal state, OS and app version. No sessions, no freeze reports, no performance data. Never names, amounts, typed text, screenshots, a device identifier or your IP address (not stored). Apple Watch sends none.</p>
 <p>Basis: our legitimate interest in an app that works (Art. 6(1)(f) GDPR). Processor: Functional Software, Inc. d/b/a Sentry, which stores the reports in its EU region in Frankfurt (o4511834762182656.ingest.de.sentry.io); access from the USA is covered by the EU-US Data Privacy Framework and Standard Contractual Clauses. Kept 30 to 90 days. You can object at any time with Settings → Crash reports: reports stop at once.</p>
 
 <h2 id="your-rights">7. Your rights</h2>
 <p>You can ask for access, correction, deletion, restriction or a copy of your data, withdraw your consent at any time, and object to what we do on our legitimate interest — for crash reports with the Settings switch above, for the rest by email. As we hold only random IDs, we may need something like a purchase receipt to find your data (Art. 11 GDPR). We reply within a month. You can also complain to the Polish data protection authority, UODO (uodo.gov.pl), or the one where you live.</p>
-<p>Settings → Data deletes every receipt, or erases everything on this device or on all your devices and in iCloud. Deleting the app removes what it stored on that device; with sync on, the iCloud copy stays until you erase all devices. Our processors are bound by data processing agreements; a copy of the transfer safeguards is available on request. No data is required from you, and no automated decisions are made about you.</p>
+<p>Settings → Data deletes every receipt, or erases everything on this device or on all your devices and in iCloud (except the note above). Deleting every receipt leaves the end times in the link with the Mac; they expire by themselves. Deleting the app removes what it stored on that device; with sync on, the iCloud copy stays until you erase all devices. Our processors are bound by data processing agreements; a copy of the transfer safeguards is available on request. No data is required from you, and no automated decisions are made about you.</p>
 
 <h2 id="children-and-changes">8. Children and changes</h2>
 <p>Meeting Cost is rated 4+; children under 16 should ask a parent before sharing statistics. When this policy changes, we update the date above. Continued use is never treated as consent. Emails you send us are used only to answer you (Art. 6(1)(b) and (f) GDPR), held by our email provider and deleted at most two years after your last message.</p>
@@ -69,7 +73,7 @@ footer p{color:#6F695F}
 </main>
 <footer>
 <p>© 2026 Meeting Cost by Dzianis Bely · <a href="privacy.html">Privacy</a> · <a href="support.html">Support</a> · <a href="mailto:dzianis.bely@proton.me">Contact</a></p>
-<p>Apple, Apple Watch, iPhone, iCloud, Siri, Digital Crown and App Store are trademarks of Apple Inc., registered in the U.S. and other countries.</p>
+<p>Apple, Apple Watch, Apple Vision Pro, iPhone, iPad, Mac, macOS, Handoff, iCloud, Siri, Digital Crown and App Store are trademarks of Apple Inc., registered in the U.S. and other countries.</p>
 </footer>
 </body>
 </html>
